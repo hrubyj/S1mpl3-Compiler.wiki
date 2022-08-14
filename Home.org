@@ -18,3 +18,6 @@
 | STA |	0 | 0 | Takes the value on top of the stack as the value to store and the value under it (SP - 1) as the address to store it at. Stores the value at the address in heap. On failure throws an exception. |
 | PLD |	0 | 0 | Essentially a dynamic LOD, where the level is the value on top of the stack and the address the value under it (SP - 1). Pushes the value on level, address of the stack onto the stack. |
 | PST |	0 | 0 | Essentially a dynamic STO, where the level is the value on top of the stack, the address the value under it (SP - 1) and the value to be stored is on the index SP - 2. Stores the value into level, address of the stack. |
+
+** Examples
+[[https://phix.zcu.cz/moodle/mod/page/view.php?id=234411][Moodle]]
